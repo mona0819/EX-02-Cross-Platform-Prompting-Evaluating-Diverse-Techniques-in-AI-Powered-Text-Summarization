@@ -30,6 +30,7 @@ User experience
 
 ## Prompt Techniques
 1. Zero shot prompting:
+```
 Definition: Giving an instruction to AI without providing examples.
 
 Prompt:
@@ -62,8 +63,10 @@ Meaning of blockchain
 How it works
 Advantages
 Applications of blockchain technology
+```
 
 2. Few-shot Prompting
+```
 Definition: Providing a few examples before asking AI to perform the task.
 
 Prompt:
@@ -119,8 +122,10 @@ Blockchain is used in many fields such as cryptocurrency, banking, supply chain 
 
 Copilot:
 Blockchain technology is a digital system that stores information in connected blocks. It allows data to be recorded securely and shared across a network without a central authority. Blockchain works by grouping transactions into blocks, verifying them through network participants, and linking each block to the previous one. This process creates a transparent and tamper-resistant record of data. Blockchain improves security, reduces fraud, and increases trust because records cannot be easily changed. It also enhances transparency by allowing participants to view verified transactions. Blockchain supports faster and more efficient processes by reducing the need for intermediaries. The technology is widely used in cryptocurrencies, digital payments, supply chain management, healthcare, banking, and smart contracts. Organizations use blockchain to improve data security, track assets, and automate transactions. Overall, blockchain provides a reliable way to store, verify, and share information in a secure, transparent, and decentralized manner.
+```
 
 3. Chain-of-Thought Prompting
+```
 Definition: Asking AI to consider the important aspects of a topic systematically before producing the final answer.
 
 Prompt:
@@ -156,8 +161,10 @@ Blockchain is used in cryptocurrencies, banking, supply chain tracking, healthca
 
 Copilot:
 Blockchain is a decentralized digital ledger that records and stores transactions across a network of computers. It works by grouping transactions into blocks, which are verified by network participants before being added to a chain of previous blocks. Each block contains transaction data and a cryptographic link to the preceding block, making the records secure and difficult to alter. Cryptography plays a key role in protecting data, ensuring integrity, and building trust among users. Blockchain offers several advantages, including transparency, security, accuracy, and reduced reliance on intermediaries. However, it also has limitations such as scalability challenges, energy consumption in some systems, and regulatory concerns. The technology is widely used in cryptocurrencies, digital payments, supply chain tracking, healthcare record management, banking services, and smart contracts. Overall, blockchain provides a secure and transparent way to record, verify, and share information while supporting greater efficiency and trust in digital transactions.
+```
 
 4. Role-based Prompting
+```
 Definition: Assigning a specific role to AI to generate a response from a particular perspective.
 
 Prompt:
@@ -204,8 +211,10 @@ Blockchain is a digital system used to store and share information securely. Ins
 One of the main advantages of blockchain is security, as records are protected and cannot be easily altered. It also improves transparency because all participants can view verified information. In addition, blockchain reduces the need for middlemen, making processes faster and more efficient.
 
 Blockchain is used in many fields, including digital payments, cryptocurrencies, banking, healthcare, supply chain management, and smart contracts. Overall, blockchain provides a reliable, secure, and transparent way to record and share information in the digital world.
+```
 
 **Comparative Evaluation**
+
 The following is an illustrative evaluation table, not actual measured test results. Replace it with your observations after testing all four platforms.
 
 Rating scale: 1 = Poor, 2 = Fair, 3 = Good, 4 = Very Good, 5 = Excellent.
@@ -218,6 +227,7 @@ Rating scale: 1 = Poor, 2 = Fair, 3 = Good, 4 = Very Good, 5 = Excellent.
 | Role-based          | 4        | 5        | 5         | 4     |
 
 **Platform Comparison**
+
 Illustrative scores for comparison (out of 5):
 
 
