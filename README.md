@@ -254,6 +254,6 @@ Illustrative scores for comparison (out of 5):
 3. Chain-of-Thought prompting encourages systematic coverage of important concepts.
 4. Role-based prompting produces summaries suited to a particular audience.
    
-## Result
+### Result
 Thus, different prompting techniques were tested conceptually across four AI platforms for summarizing blockchain technology. Their effectiveness can be compared using accuracy, coherence, simplicity, speed, and user experience. The best combination should be selected based on the actual experimental observations.
 
